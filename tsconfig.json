@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    /* Basic Options */
+    "target": "es2020", // Kompilasi ke JavaScript versi modern yang didukung Node.js
+    "module": "commonjs", // Gunakan sistem modul klasik Node.js (require/module.exports)
+    "outDir": "./dist", // Simpan hasil kompilasi di folder 'dist'
+    "rootDir": "./src", // Kode sumber kita ada di folder 'src'
+
+    /* Strict Type-Checking Options */
+    "strict": true, // Aktifkan semua pengecekan tipe yang ketat
+
+    /* Module Resolution Options */
+    "esModuleInterop": true, // Memungkinkan interoperabilitas antara CommonJS dan ES Modules
+
+    /* Advanced Options */
+    "skipLibCheck": true, // Lewati pengecekan tipe dari file deklarasi (library)
+    "forceConsistentCasingInFileNames": true // Hindari kesalahan karena beda kapitalisasi nama file
+  },
+  "include": [
+    "src/**/*" // Pastikan hanya file di dalam folder 'src' yang di-compile
+  ],
+  "exclude": [
+    "node_modules" // Abaikan folder node_modules
+  ]
+}
